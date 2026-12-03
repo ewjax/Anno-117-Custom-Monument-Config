@@ -32,7 +32,7 @@
             "label": "Colosseum Event Preparation Time Multiplier (default = 1.0)",
             "default": "1.0"
         },
-        "colosseum_eventduration_multiplier": 
+        "colosseum_eventduration_multiplier":
         {
             "group": "colosseum_group",
             "label": "Colosseum Event Duration Multiplier (default = 1.0)",
